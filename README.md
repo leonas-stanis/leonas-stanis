@@ -52,6 +52,13 @@ leonas.nojus@gmail.com
 
 ## Projects
 
+#### [Spine](https://github.com/leonas-stanis/Spine)
+Personal game collection, backlog, and purchase tracker with library, wishlist, cart and stats dashboards, built with Starlette and SQLite.
+
+**Stack:** ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Starlette](https://img.shields.io/badge/Starlette-2D2D2D?style=for-the-badge) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Jinja](https://img.shields.io/badge/Jinja-000000?style=for-the-badge&logo=jinja&logoColor=white)
+
+---
+
 #### [SplitBox](https://github.com/leonas-stanis/SplitBox)
 IoT speedrunning & session timer built on a FastAPI + SQLite web app that hands off to a Raspberry Pi 5 arcade deck over MQTT/TLS.
 
